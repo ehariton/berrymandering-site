@@ -1,0 +1,15 @@
+@font-face { font-family: "Jua"; src: url("/assets/Jua-Regular.ttf") format("truetype"); font-display: swap; } /* SIL OFL 1.1, see OFL.txt */
+:root { --ink:#2A2140; --rust:#B4674D; --straw:#CF4C6A; --blue:#1F5A91; --cream:#E5D5B1; --paper:#F3F0F6; }
+* { box-sizing: border-box; }
+body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:16px;
+  background:var(--paper); color:var(--ink); font:18px/1.45 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, sans-serif; }
+.card { max-width:460px; width:100%; text-align:center; background:#fff; border:6px solid var(--cream); border-radius:38px; padding:28px 24px 24px; }
+.icon { border-radius:36px; display:block; margin:0 auto 12px; max-width:50%; height:auto; }
+h1 { font-family:"Jua", ui-rounded, system-ui, sans-serif; font-weight:400; font-size:2.1rem; line-height:1.1; color:var(--rust); margin:.2em 0 .3em; }
+.tag { font-family:"Jua", ui-rounded, system-ui, sans-serif; font-size:1.4rem; margin:0 0 .6em; }
+.s { color:var(--straw); } .b { color:var(--blue); }
+.button { display:inline-block; margin:10px 0 6px; padding:14px 30px; border-radius:999px; background:var(--straw); color:#fff;
+  font-family:"Jua", ui-rounded, system-ui, sans-serif; font-size:1.4rem; text-decoration:none; box-shadow:0 5px 0 #A53A55; }
+.button:active { transform:translateY(3px); box-shadow:0 2px 0 #A53A55; }
+.small { font-size:.85rem; opacity:.7; }
+a { color:var(--blue); }

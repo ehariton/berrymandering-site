@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["873DR22SDN.com.tessellationgames.berrymandering"],
+        "components": [
+          { "/": "/play" },
+          { "/": "/daily" }
+        ]
+      }
+    ]
+  }
+}
