@@ -19,3 +19,20 @@ a { color:var(--blue); }
 .card.legal h2 { font-family:"Jua", ui-rounded, system-ui, sans-serif; font-weight:400; font-size:1.3rem; color:var(--rust); margin:1.2em 0 .2em; }
 .card.legal p, .card.legal ul { margin:.4em 0; }
 .card.legal ul { padding-left:1.2em; }
+/* Board-game page (board-game.html) */
+.card.board { max-width:640px; }
+.card.board .icon { max-width:96px; }
+.card.board .lead { margin:.3em 0 .5em; }
+.card.board .tag { text-wrap:balance; }
+.edition { margin:18px 0 0; padding:14px 14px 16px; border:4px solid var(--cream); border-radius:28px; background:#FFFCF6; text-align:center; position:relative; }
+.edition img.photo { display:block; width:100%; height:auto; border-radius:18px; background:#fff; }
+.edition h2 { font-family:"Jua", ui-rounded, system-ui, sans-serif; font-weight:400; font-size:1.6rem; line-height:1.15; color:var(--rust); margin:.7em 0 .2em; }
+.edition p { margin:.3em 0 .4em; }
+.edition .button { margin-top:8px; }
+.tag-few { display:inline-block; margin:12px 0 .2em; padding:3px 12px; border-radius:999px; background:var(--straw); color:#fff; font-size:.8rem; font-weight:700; letter-spacing:.02em; }
+.edition.teaser { border-style:dashed; background:transparent; padding:16px 14px; }
+.edition.teaser h2 { font-size:1.3rem; margin-top:0; }
+.back-to-app { margin-top:22px; }
+.back-to-app a.button { background:var(--blue); box-shadow:0 5px 0 #174670; }
+.back-to-app a.button:active { box-shadow:0 2px 0 #174670; }
+@media (min-width:560px) { .edition.has-photo { display:grid; grid-template-columns:240px 1fr; gap:18px; align-items:center; text-align:left; } .edition.has-photo h2 { margin-top:0; } .tag-few { margin-top:0; } }
